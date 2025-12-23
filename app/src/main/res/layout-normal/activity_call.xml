@@ -259,14 +259,14 @@
             android:layout_height="wrap_content"
             android:visibility="gone"
             app:constraint_referenced_ids="callToggleHold,callAddHolder"
-            tools:visibility="visible"/>
+            tools:visibility="visible" />
 
         <androidx.constraintlayout.widget.Group
             android:id="@+id/controlsTwoCalls"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:visibility="gone"
-            app:constraint_referenced_ids="callSwapHolder,callMergeHolder"/>
+            app:constraint_referenced_ids="callSwapHolder,callMergeHolder" />
 
         <ImageView
             android:id="@+id/callToggleMicrophone"
@@ -283,6 +283,7 @@
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintVertical_bias="@dimen/vertical_bias_button"/>
 
+
         <com.goodwy.commons.views.MyTextView
             android:id="@+id/call_toggle_microphone_label"
             android:layout_width="0dp"
@@ -296,6 +297,8 @@
             app:layout_constraintEnd_toEndOf="@+id/callToggleMicrophone"
             app:layout_constraintStart_toStartOf="@+id/callToggleMicrophone"
             app:layout_constraintTop_toBottomOf="@+id/callToggleMicrophone"/>
+
+
 
         <LinearLayout
             android:id="@+id/callDialpadHolder"
@@ -532,6 +535,40 @@
             app:layout_constraintStart_toStartOf="@+id/callAddContactHolder"
             app:layout_constraintTop_toBottomOf="@+id/callAddContactHolder"/>
 
+
+        <!-- Call Recording Button -->
+
+        <ImageView
+            android:id="@+id/callRecord"
+            android:layout_width="@dimen/call_button_size"
+            android:layout_height="@dimen/call_button_size"
+            android:layout_marginEnd="24dp"
+            android:contentDescription="Record Call"
+            android:padding="@dimen/bigger_margin"
+            android:src="@drawable/ic_record"
+            app:layout_constraintBottom_toBottomOf="@+id/callEnd"
+            app:layout_constraintEnd_toStartOf="@+id/callEnd"
+            app:layout_constraintHorizontal_bias="0.953"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/callEnd"
+            app:layout_constraintVertical_bias="1.0" />
+
+
+        <TextView
+            android:id="@+id/callRecordLabel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/small_margin"
+            android:gravity="center"
+            android:text="Record"
+            android:textColor="@color/white"
+            android:textSize="@dimen/normal_text_size"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="@+id/callRecord"
+            app:layout_constraintStart_toStartOf="@+id/callRecord"
+            app:layout_constraintTop_toBottomOf="@+id/callRecord"
+            app:layout_constraintVertical_bias="0.071" />
+
         <ImageView
             android:id="@+id/callEnd"
             android:layout_width="@dimen/call_button_size"
@@ -618,6 +655,8 @@
                 android:id="@+id/dialpad_include"
                 layout="@layout/dialpad_call"/>
         </RelativeLayout>
+
+
     </androidx.constraintlayout.widget.ConstraintLayout>
 
     <androidx.constraintlayout.widget.ConstraintLayout
