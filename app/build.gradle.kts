@@ -163,6 +163,10 @@ dependencies {
     implementation(libs.eventbus)
     implementation(libs.libphonenumber)
     implementation(libs.geocoder)
+    implementation(libs.androidx.appcompat)
+    implementation(libs.material)
+    implementation(libs.androidx.activity)
+    implementation(libs.androidx.constraintlayout)
     detektPlugins(libs.compose.detekt)
 
     //Goodwy
@@ -178,4 +182,9 @@ dependencies {
     //timer
     implementation(libs.bundles.lifecycle)
     ksp(libs.androidx.room.compiler)
+    // Retrofit
+    implementation("com.squareup.retrofit2:retrofit:2.11.0")
+    implementation("com.squareup.retrofit2:converter-gson:2.11.0")
+// OkHttp (logging)
+    implementation("com.squareup.okhttp3:logging-interceptor:4.12.0")
 }
